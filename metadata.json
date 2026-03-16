@@ -1,0 +1,7 @@
+{
+  "name": "HairStyle AI Preview",
+  "description": "AI-powered hairstyle preview and recommendation service based on your face shape.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
